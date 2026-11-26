@@ -28,6 +28,10 @@ and remain its sole maintainer.
   recovery notifications end to end.
 - Updated application images and dependencies following a container security audit. Checked
   compatibility, scanned the exact images deployed by CI, and verified service health after rollout.
+- **Galaxy at AI Journey 2026.** Built the interactive 3D demo for Sber’s Quantum Technologies Center.
+  Visitors can explore an animated exploded view of the hardware, adjust 1,024 chip weights from a tablet,
+  and see simulated signal flow update on the main display. Built with Three.js and TypeScript, with both
+  screens kept in sync over WebSocket.
 
 #### DevOps · fintech platform, remote · May – Sep 2026
 
