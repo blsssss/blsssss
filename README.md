@@ -65,6 +65,10 @@ Kubernetes, GitOps on GitLab CI, Cloudflare and Imperva in front, 350–400 RPS 
   <img alt="Kubernetes, Docker, Linux, Nginx, Cloudflare, GitLab, GitHub Actions, Grafana, Prometheus, PostgreSQL, Redis, Go, Python, C++" src="https://skillicons.dev/icons?i=kubernetes%2Cdocker%2Clinux%2Cnginx%2Ccloudflare%2Cgitlab%2Cgithubactions%2Cgrafana%2Cprometheus%2Cpostgres%2Credis%2Cgo%2Cpython%2Ccpp&theme=dark">
 </picture>
 
+### Competitions
+
+I captained a team from MTUCI at the **SibCTF 2026** Attack–Defense final in Moscow. We placed **7th out of 12 teams**.
+
 ### Projects
 
 <table>
